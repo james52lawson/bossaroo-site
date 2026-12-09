@@ -13,6 +13,9 @@
   h1 { font-size: 44px; line-height: 1.1; margin: 0 0 16px; color: var(--navy); }
   .soon { color: var(--muted); }
   a { color: var(--navy); }
+  .try { display: inline-block; margin: 8px 0 0; padding: 14px 24px; border-radius: 999px; background: var(--navy); color: #FFFFFF; font-weight: 700; text-decoration: none; }
+  .try:hover, .try:focus-visible { background: var(--ink); }
+  .note { margin: 8px 0 24px; color: var(--muted); font-size: 16px; }
   footer { margin-top: 56px; font-size: 15px; color: var(--muted); }
 </style>
 </head>
@@ -20,6 +23,9 @@
 <main>
   <h1>Bossaroo</h1>
   <p><strong>Become the manager people actually want to work for.</strong> Bossaroo turns real management skills into daily practice you do right on your phone.</p>
+  <!-- The web beta's expected free address. The real one is fixed at the first deploy (docs/plans/web-beta.md, step 20). -->
+  <p><a class="try" href="https://bossaroo.expo.app">Try the beta in your browser</a></p>
+  <p class="note">Nothing to install. It works on your phone or your computer.</p>
   <p class="soon">Coming soon to Android.</p>
   <footer><a href="/privacy/">Privacy policy</a> · <a href="mailto:privacy@bossaroo.com">privacy@bossaroo.com</a></footer>
 </main>
